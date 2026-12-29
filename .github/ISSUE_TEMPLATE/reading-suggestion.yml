@@ -1,0 +1,43 @@
+name: Reading suggestion · Proposition de lecture
+description: Suggest another reading for one line of a transcription. · Proposer une autre lecture pour une ligne d'une transcription.
+title: "Reading suggestion: "
+labels: ["reading-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One line per suggestion, please. Valérian compares every suggestion with the photograph before changing anything.
+        Une ligne par proposition, s'il vous plaît. Valérian compare chaque proposition à la photographie avant de modifier quoi que ce soit.
+  - type: input
+    id: act
+    attributes:
+      label: Act id · Identifiant de l'acte
+      description: The id at the end of the page address, for example e-76-jacques-girois-1473. · L'identifiant à la fin de l'adresse de la page.
+    validations:
+      required: true
+  - type: input
+    id: line
+    attributes:
+      label: Line · Ligne
+      description: As numbered in the transcription, for example 12 or FACE 2. · Telle que numérotée dans la transcription.
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current reading · Lecture actuelle
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Suggested reading · Lecture proposée
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Why (optional) · Pourquoi (facultatif)
+      description: What you see on the photograph. · Ce que vous voyez sur la photographie.
